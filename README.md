@@ -121,7 +121,7 @@ The third mod was to install a tougher spring on the buffer tube. The weak sprin
 
 Hardware for the [Filamentalist Rollers](https://github.com/Carrot-collective/ERCF_v2/tree/master/Recommended_Options/Filamentalist_Rewinder/Filamentalist_FV3_Rewinder). Quantities are in their docs. \
 Filamentalist one-way bearings: https://a.co/d/0h9YtOMt \
-Filamentalist Springs: https://a.co/d/0beVFlb8 \
+Filamentalist Springs: https://a.co/d/09KwEwmt \
 608 Bearings: https://a.co/d/0bcoLnwL \
 688 Bearings: https://a.co/d/02Pbp8nU
 
